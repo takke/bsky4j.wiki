@@ -41,3 +41,17 @@ $ git push -u origin pr_add_nullable_to_facets
 ```
 
 - PRする
+
+
+## マージされたブランチを消す
+
+```
+# マージ済みブランチ一覧を表示
+$ git branch --merged
+
+# 削除
+$ git branch -d pr_xxx
+
+# git branch -a で出てくるリモート追跡ブランチを消す
+$ git fetch --prune
+```
