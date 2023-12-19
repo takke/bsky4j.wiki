@@ -1,0 +1,21 @@
+Welcome to the bsky4j wiki!
+
+# 本家にPRを送るためのメモ
+
+- 基本的に main ブランチで作業していく
+- PR 用ブランチを作って、PR を送る
+```
+# main ブランチから PR 用ブランチを作る
+$ git checkout -b pr_add_nullable_to_facets
+
+# 必要なコミットだけ選ぶ(残す)
+$ git rebase -i HEAD~5
+...
+```
+
+- push する
+```
+$ git push -u origin pr_add_nullable_to_facets
+```
+
+- PRする
