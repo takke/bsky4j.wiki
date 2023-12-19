@@ -2,6 +2,9 @@ Welcome to the bsky4j wiki!
 
 # 本家にPRを送るためのメモ
 
+https://github.com/takke/misskey4j/wiki も参考に。
+
+
 - 基本的に main ブランチで作業していく
 - PR 用ブランチを作って、PR を送る
 ```
