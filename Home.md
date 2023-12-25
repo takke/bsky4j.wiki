@@ -45,6 +45,8 @@ $ git push -u origin pr_add_nullable_to_facets
 
 ## マージされたブランチを消す
 
+- 事前にPRの `Delete Branch` を実行しておく
+
 ```
 # マージ済みブランチ一覧を表示
 $ git branch --merged
