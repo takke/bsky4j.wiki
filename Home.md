@@ -17,7 +17,7 @@ $ git push
 
 ```
 $ git switch main
-$ git rebase upstream/master
+$ git rebase upstream/main
 ```
 
 
@@ -31,7 +31,7 @@ $ git rebase upstream/master
 $ git checkout -b pr_add_nullable_to_facets
 
 # 必要なコミットだけ選ぶ(残す)
-$ git rebase -i HEAD~5
+$ git rebase -i upsteam/main
 ...
 ```
 
